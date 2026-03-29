@@ -17,7 +17,6 @@ A next-generation, immersive 3D developer portfolio for **Harshit Singh**, built
 | 📊 Dashboard | Contribution heatmap, LeetCode rings, activity bars |
 | 📬 Contact | Floating contact hub with social links |
 | 🤖 AI Assistant | Claude-powered chatbot with local knowledge fallback |
-| 💻 Terminal | Functional dev terminal with portfolio commands |
 | 🎠 Loading Screen | Cinematic progress loader |
 | 🖱 Custom Cursor | Glowing dot + ring cursor (desktop) |
 
@@ -57,34 +56,10 @@ The AI assistant works in two modes:
 ### Mode 1 — Local Knowledge Base (No API Key)
 Works out of the box. The assistant uses a built-in knowledge base to answer questions about Harshit. No setup needed.
 
-### Mode 2 — Claude AI (Full Intelligence)
-1. Get an API key from [console.anthropic.com](https://console.anthropic.com)
-2. Create `.env` in the project root:
-   ```
-   VITE_ANTHROPIC_API_KEY=sk-ant-your-key-here
-   ```
 3. Restart the dev server
 
 The assistant auto-upgrades to Claude when a valid key is detected.
 
----
-
-## 💻 Terminal Commands
-
-Type these in the floating terminal (bottom-left):
-
-| Command | Description |
-|---|---|
-| `help` | Show all available commands |
-| `about` | About Harshit |
-| `skills` | Tech stack with progress bars |
-| `projects` | Project showcase |
-| `journey` | Learning timeline |
-| `contact` | Contact details |
-| `github` | Open GitHub profile |
-| `leetcode` | Open LeetCode profile |
-| `clear` | Clear terminal |
-| `whoami` | Current user info |
 
 ---
 
@@ -135,7 +110,7 @@ npm run build
 # Output → dist/
 ```
 
-### Deploy to Vercel (Recommended)
+### Deploy to Vercel 
 ```bash
 npm install -g vercel
 vercel
@@ -143,13 +118,6 @@ vercel
 
 Add `VITE_ANTHROPIC_API_KEY` in Vercel project environment variables.
 
-### Deploy to Netlify
-```bash
-npm run build
-# Drag & drop dist/ folder to netlify.com
-```
-
-Add `VITE_ANTHROPIC_API_KEY` in Netlify → Site Settings → Environment Variables.
 
 ### Deploy to GitHub Pages
 ```bash
@@ -165,24 +133,7 @@ npm run build && npm run deploy
 
 ---
 
-## ⚙ Customization
 
-### Update Content
-Edit `src/data/portfolioKnowledge.js` to update:
-- Biography, skills, projects
-- AI assistant knowledge base
-- Contact links
-
-### Change Colors
-Edit `tailwind.config.js` — accent colors are under `theme.extend.colors.accent`.
-
-### Add Projects
-Add to the `PROJECTS` array in `src/components/Projects.jsx`.
-
-### Add Timeline Events
-Add to `TIMELINE` in `src/components/Timeline.jsx`.
-
----
 
 ## 🛠 Tech Stack
 
@@ -195,7 +146,3 @@ Add to `TIMELINE` in `src/components/Timeline.jsx`.
 - **Anthropic Claude API** — AI assistant intelligence
 
 ---
-
-## 📄 License
-
-MIT © Harshit Singh 2026
