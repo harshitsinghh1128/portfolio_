@@ -26,6 +26,56 @@ const PROJECTS = [
       "User-friendly interface",
     ],
   },
+  {
+    id: "marupade",
+    name: "Marupade",
+    tagline: "Smart Campus Lost & Found Ecosystem",
+    description:
+      "A campus-wide lost and found platform that allows users to report lost items, report found items, search listings and reclaim belongings through ownership verification and fraud prevention workflows.",
+
+    status: "Completed",
+    year: "2026",
+
+    github: "https://github.com/harshitsinghh1128/lost_and_found_portal",
+
+    gradient: "from-emerald-500/20 to-teal-500/20",
+    accentColor: "#10b981",
+    icon: "🔍",
+
+    tech: ["React", "Next.js", "Node.js", "MongoDB", "Tailwind CSS"],
+
+    highlights: [
+      "Report lost & found items",
+      "Campus-wide search listings",
+      "Ownership verification",
+      "Fraud prevention workflows",
+    ],
+  },
+  {
+    id: "creditcardui",
+    name: "Flutter Credit Card UI",
+    tagline: "Interactive Credit Card Interface",
+    description:
+      "A modern Flutter application showcasing an interactive credit card interface with responsive layouts, smooth animations, reusable widgets and fintech-inspired design.",
+
+    status: "Completed",
+    year: "2026",
+
+    github: "https://github.com/harshitsinghh1128/Flutter-Credit-Card-UI",
+
+    gradient: "from-blue-500/20 to-indigo-500/20",
+    accentColor: "#6366f1",
+    icon: "💳",
+
+    tech: ["Flutter", "Dart", "UI/UX", "Fintech"],
+
+    highlights: [
+      "Interactive credit card UI",
+      "Responsive fintech layouts",
+      "Smooth card animations",
+      "Reusable widgets & components",
+    ],
+  },
 ]
 
 function ProjectCard({ project, isInView, index }) {

@@ -176,7 +176,7 @@ export default function Hero({ mouseX, mouseY }) {
         >
           {[
             { label: 'CS Student', value: '2025–' },
-            { label: 'Projects Built', value: '1+' },
+            { label: 'Projects Built', value: '3+' },
             { label: 'LeetCode', value: 'Active' },
             { label: 'Stack', value: 'Flutter · Java · JS' },
           ].map((s, i) => (

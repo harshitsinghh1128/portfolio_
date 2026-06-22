@@ -45,6 +45,32 @@ and never stopping the learning process.`,
         'User-friendly interface for seamless parking experience',
       ],
     },
+    {
+      name: 'Marupade',
+      description: 'A campus-wide lost and found platform that allows users to report lost items, report found items, search listings and reclaim belongings through ownership verification and fraud prevention workflows.',
+      tech: ['React', 'Next.js', 'Node.js', 'MongoDB', 'Tailwind CSS'],
+      github: 'https://github.com/harshitsinghh1128/lost_and_found_portal',
+      status: 'Completed',
+      highlights: [
+        'Report lost & found items',
+        'Campus-wide search listings',
+        'Ownership verification',
+        'Fraud prevention workflows',
+      ],
+    },
+    {
+      name: 'Flutter Credit Card UI',
+      description: 'A modern Flutter application showcasing an interactive credit card interface with responsive layouts, smooth animations, reusable widgets and fintech-inspired design.',
+      tech: ['Flutter', 'Dart', 'UI/UX', 'Fintech'],
+      github: 'https://github.com/harshitsinghh1128/Flutter-Credit-Card-UI',
+      status: 'Completed',
+      highlights: [
+        'Interactive credit card interface',
+        'Smooth animations',
+        'Reusable widgets',
+        'Fintech-inspired design',
+      ],
+    },
   ],
 
   journey: [
@@ -66,8 +92,8 @@ and never stopping the learning process.`,
       answer: `Harshit's tech stack includes:\n• **Languages:** Java, JavaScript, HTML, CSS, Dart\n• **Frameworks:** Flutter (mobile apps)\n• **Tools:** Git, GitHub, VS Code, REST APIs\n• **Core concepts:** Data Structures & Algorithms, OOP\n• **Currently learning:** Backend development, Node.js, databases, and full-stack architecture`,
     },
     {
-      questions: ['projects', 'what has he built', 'portfolio projects', 'parkez'],
-      answer: `Harshit's featured project is **ParkEz** — a smart parking solution built with Flutter that simplifies parking management and improves accessibility. It features real-time slot availability, cross-platform support, and a seamless user interface. You can check it out at: https://github.com/harshitsinghh1128/ParkEz`,
+      questions: ['projects', 'what has he built', 'portfolio projects', 'parkez', 'marupade', 'credit card'],
+      answer: `Harshit has built three projects:\n• **ParkEz** — a smart parking solution built with Flutter that simplifies parking management. (GitHub: github.com/harshitsinghh1128/ParkEz)\n• **Marupade** — a campus-wide lost and found platform built with React, Next.js, Node.js, and MongoDB. (GitHub: github.com/harshitsinghh1128/lost_and_found_portal)\n• **Flutter Credit Card UI** — a modern Flutter application showcasing an interactive credit card interface. (GitHub: github.com/harshitsinghh1128/Flutter-Credit-Card-UI)`,
     },
     {
       questions: ['contact', 'how to reach', 'email', 'linkedin', 'how can i contact'],
